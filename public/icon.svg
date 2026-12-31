@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Usage Observatory">
+  <title>Usage Observatory</title>
+  <defs>
+    <clipPath id="__tile_clip"><rect width="512" height="512" rx="112"/></clipPath>
+    
+    <linearGradient id="bg" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#1b0a36"/>
+      <stop offset="55%" stop-color="#100621"/>
+      <stop offset="100%" stop-color="#07030e"/>
+    </linearGradient>
+    <radialGradient id="nebula" cx="0.5" cy="0.46" r="0.52">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#6d28d9" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#08040f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="orbitA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e9d5ff"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="orbitB" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5d0fe"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#__tile_clip)">
+    
+    <rect width="512" height="512" fill="url(#bg)"/>
+    <rect width="512" height="512" fill="url(#nebula)"/>
+    
+    <!-- outer observatory gauge ring: non-overlapping active arc + subtle dotted remaining arc -->
+    <path d="M 114 374 A 184 184 0 0 1 114 138" fill="none" stroke="#4d2c85" stroke-width="11" stroke-linecap="round" stroke-dasharray="1 24"/>
+    <path d="M 134 118 A 184 184 0 1 1 134 394" fill="none" stroke="#b895ff" stroke-opacity="0.72" stroke-width="11" stroke-linecap="round"/>
+    <!-- signature intersecting orbital rings from Usage Observatory header -->
+    <ellipse cx="256" cy="256" rx="154" ry="62" fill="none" stroke="url(#orbitA)" stroke-width="18" transform="rotate(-18 256 256)"/>
+    <ellipse cx="256" cy="256" rx="154" ry="62" fill="none" stroke="url(#orbitB)" stroke-width="18" transform="rotate(42 256 256)"/>
+    <!-- orbiting measurement nodes -->
+    <circle cx="394" cy="211" r="15" fill="#f3e8ff"/>
+    <circle cx="152" cy="162" r="13" fill="#e879f9"/>
+    <!-- luminous observatory core -->
+    <circle cx="256" cy="256" r="52" fill="#b895ff" fill-opacity="0.28"/>
+    <path d="M 256 198 Q 262 250 314 256 Q 262 262 256 314 Q 250 262 198 256 Q 250 250 256 198 Z" fill="#faf5ff"/>
+    <circle cx="256" cy="256" r="18" fill="#d8b4fe"/>
+  </g>
+  <rect x="3" y="3" width="506" height="506" rx="109" fill="none" stroke="rgba(184,149,255,0.22)" stroke-width="6"/>
+</svg>
